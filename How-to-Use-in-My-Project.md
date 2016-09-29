@@ -1,5 +1,5 @@
 ### Create a JUnit Test
-This should call your service externally.  There are some examples [here][1].
+This should call your service externally.  Here is an http example [HttpLoadTest.java](HttpLoadTest.java)
 
 ### Test you JUnit Test
 Make sure the test runs successfully once through your IDE in the usual way.
@@ -7,7 +7,7 @@ Make sure the test runs successfully once through your IDE in the usual way.
 ### Separate Unit Tests and Integration/Load Tests (Optional)  
 
 It is a good idea to separate your unit tests from your load tests or
-integration tests.  To do this, create a tagging [interface][2] and then using
+integration tests.  To do this, create a tagging interface and then using
 that annotation to tag your JUnit test classes.  Adding the following to your
 pom.xml under the <plugins> element.  This will separate integration tests to
 only run in the `verify` target (make sure to replace <excludedGroups> with your
@@ -92,6 +92,3 @@ Take a look at the [Configuration](Configuration) section.
 
 ### Generate a report
     $ $HORNET/bin/hornet -cp <TEST_JAR_FILE> --config [PATH_TO_CONFIG] report --html-report
-
-[1]: https://ghe.spotify.net/eyal/hornet-example/tree/master/src/test/java/com/spotify/hornet/example
-[2]: https://ghe.spotify.net/eyal/hornet-example/blob/master/src/test/java/com/spotify/hornet/example/IntegrationTest.java
