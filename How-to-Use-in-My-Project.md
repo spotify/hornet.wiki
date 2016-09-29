@@ -1,5 +1,6 @@
 ### Create a JUnit Test
-This should call your service externally.  Here is an http example [HttpLoadTest.java](HttpLoadTest.java)
+This should call your service externally.  Here is an http example [HttpLoadTest.java](HttpLoadTest.java).
+Here is a [Basic JUnit Test Template](Basic JUnit Test Template).
 
 ### Test you JUnit Test
 Make sure the test runs successfully once through your IDE in the usual way.
