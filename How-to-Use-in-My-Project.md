@@ -78,7 +78,7 @@ Build everything:
     mvn compile test-compile assembly:single jar:test-jar
 
 ### Download and Build Hornet
-You can clone the project or download a zip for github
+You can clone the project or download a [zip from github][1].
 
      $ git@ghe.spotify.net:eyal/hornet.git
      $ sbt assembly
@@ -93,3 +93,5 @@ Take a look at the [Configuration](Configuration) section.
 
 ### Generate a report
     $ $HORNET/bin/hornet -cp <TEST_JAR_FILE> --config [PATH_TO_CONFIG] report --html-report
+
+[1]: https://github.com/spotify/hornet/releases
